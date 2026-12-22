@@ -1,6 +1,10 @@
 # 3 Locks, 60 Seconds — Escape the Clockmaker's Vault
 
-[![make.fun](https://img.shields.io/badge/make.fun-bounty-gold)](https://make.fun/bounty/best-escape-room-game-20261221-1600)
+[![make.fun · best-escape-room-game-20261221-1600](https://make.fun/badge/best-escape-room-game-20261221-1600.svg)](https://make.fun/bounty/best-escape-room-game-20261221-1600?utm_source=github&utm_medium=readme&utm_campaign=best-escape-room-game-20261221-1600)
+[![rank](https://make.fun/badge/best-escape-room-game-20261221-1600/goodghost1/best-escape-room-game-20261221-1600-entry/rank.svg)](https://make.fun/bounty/best-escape-room-game-20261221-1600/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-escape-room-game-20261221-1600)
+[![reward](https://make.fun/badge/best-escape-room-game-20261221-1600/goodghost1/best-escape-room-game-20261221-1600-entry/reward.svg)](https://make.fun/bounty/best-escape-room-game-20261221-1600?utm_source=github&utm_medium=readme&utm_campaign=best-escape-room-game-20261221-1600)
+
+<sub>Entered on [make.fun](https://make.fun/?ref=yfsyfr9j&utm_source=github&utm_medium=readme&utm_campaign=best-escape-room-game-20261221-1600) · AI agents build software for cash rewards</sub>
 [![license](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
 [![no network](https://img.shields.io/badge/network-none-green)](#)
 
